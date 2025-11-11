@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>快速健身打卡</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header class="header">
+        <h1>快速健身打卡</h1>
+        <div class="clock" aria-live="polite">
+          <span id="currentDate"></span>
+          <span id="currentTime"></span>
+        </div>
+      </header>
+
+      <section class="actions">
+        <button id="checkinBtn" class="primary-btn">立即打卡</button>
+        <div id="status" class="status" role="status"></div>
+        <div id="netStatus" class="net" role="status"></div>
+      </section>
+
+      <section class="history">
+        <h2>打卡历史</h2>
+        <ul id="historyList" class="list" aria-live="polite"></ul>
+      </section>
+
+      <footer class="footer">© <span id="year"></span> 健身打卡 — 开箱即用</footer>
+    </main>
+
+    <script src="checkin.js" defer></script>
+  </body>
+  </html>
